@@ -13,8 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://jhsutw.github.io/job-searching-prep/"),
   title: "Job Search Launchpad 2027",
   description: "六個月求職準備、打卡、投遞與公司分級儀表板。",
+  openGraph: {
+    title: "Job Search Launchpad 2027",
+    description: "500 applications · 26 weeks · US / NL / DE",
+    images: ["/job-searching-prep/og.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Job Search Launchpad 2027",
+    description: "500 applications · 26 weeks · US / NL / DE",
+    images: ["/job-searching-prep/og.png"],
+  },
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
